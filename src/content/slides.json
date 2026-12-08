@@ -61,21 +61,6 @@
       }
     },
     {
-      "id": "slide-hotels4truckers",
-      "ref": "hotels4truckers",
-      "image": {
-        "src": "/img/hotels4truckers-screenshot.png",
-        "alt": "hotels4truckers.com booking platform homepage"
-      },
-      "heading": "Hotels4Truckers booking platform",
-      "text": "A web and native iOS/Android booking platform for hotels with real tractor-trailer parking, built end to end from a purpose-built hotel database.",
-      "cta": {
-        "label": "Read the case study",
-        "pageId": "case-hotels4truckers",
-        "path": "/work/hotels4truckers"
-      }
-    },
-    {
       "id": "slide-services",
       "image": {
         "src": "/img/purlpal-screenshot.png",

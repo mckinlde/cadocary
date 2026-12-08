@@ -1,20 +1,6 @@
 {
   "offerings": [
     {
-      "name": "Custom web platforms",
-      "description": "We design and build production web platforms end to end, from data model and API through to the interface your customers use every day. For hotels4truckers we delivered a complete booking platform that lets drivers find and reserve truck-friendly parking, taking the client from concept to a live, revenue-earning product without stitching together separate vendors.",
-      "caseStudyRef": "hotels4truckers",
-      "id": "web-platforms",
-      "order": 1
-    },
-    {
-      "name": "Native mobile apps (iOS & Android)",
-      "description": "We ship native iOS and Android apps that share a backend with your web product, so customers get a consistent experience on every device. On the hotels4truckers engagement we built the mobile apps alongside the web platform, giving drivers on the road the same search, booking, and reservation flow they get on the desktop.",
-      "caseStudyRef": "hotels4truckers",
-      "id": "mobile-apps",
-      "order": 2
-    },
-    {
       "name": "Compliance-grade document automation",
       "description": "We turn recurring compliance paperwork into a templating engine that produces consistent, audit-ready documents in a fraction of the time. For spendlogic we built a procurement compliance documentation engine that generates the required templates automatically, so their team can stand behind every document while spending far less effort assembling it.",
       "caseStudyRef": "spendlogic",

@@ -98,11 +98,6 @@
           "path": "/work/spendlogic"
         },
         {
-          "id": "case-hotels4truckers",
-          "label": "Hotels4Truckers",
-          "path": "/work/hotels4truckers"
-        },
-        {
           "id": "case-purlpal",
           "label": "PURLPal",
           "path": "/work/purlpal"
