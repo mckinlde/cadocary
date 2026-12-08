@@ -96,7 +96,7 @@ describe("shipped content validation smoke check", () => {
     // Req 4.1: each existing client engagement is present as a case study.
     const caseStudyIds = new Set(loadedCaseStudies.map((cs) => cs.id));
     expect(caseStudyIds.has("spendlogic")).toBe(true);
-    expect(caseStudyIds.has("hotels4truckers")).toBe(true);
+    // expect(caseStudyIds.has("hotels4truckers")).toBe(true); removed at Dan's request
     expect(caseStudyIds.has("purlpal")).toBe(true);
 
     // Req 3.1: the Services page presents at least one Service_Offering.

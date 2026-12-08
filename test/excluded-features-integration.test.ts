@@ -115,7 +115,7 @@ beforeAll(() => {
 const EXPECTED_NEW_PAGES = [
   "dist/work/index.html",
   "dist/work/spendlogic/index.html",
-  "dist/work/hotels4truckers/index.html",
+  // hotels4truckers removed at Dan's request "dist/work/hotels4truckers/index.html",
   "dist/work/purlpal/index.html",
   "dist/services/index.html",
 ];
@@ -293,14 +293,14 @@ describe("Integration: route resolution over representative real paths (7.4, 10.
     }
 
     const caseStudyDetail = resolveRoute(
-      "/work/hotels4truckers",
+      "/work/spendlogic",
       ia,
       products,
       caseStudies,
     );
     expect(caseStudyDetail.kind).not.toBe("not-found");
     if (caseStudyDetail.kind === "page") {
-      expect(caseStudyDetail.page.path).toBe("/work/hotels4truckers");
+      expect(caseStudyDetail.page.path).toBe("/work/spendlogic");
     }
   });
 
@@ -326,14 +326,14 @@ describe("Integration: route resolution over representative real paths (7.4, 10.
     }
 
     const caseStudy = resolveRoute(
-      "/work/hotels4truckers",
+      "/work/spendlogic",
       strippedIa,
       products,
       caseStudies,
     );
     expect(caseStudy.kind).toBe("caseStudy");
     if (caseStudy.kind === "caseStudy") {
-      expect(caseStudy.caseStudy.slug).toBe("hotels4truckers");
+      expect(caseStudy.caseStudy.slug).toBe("spendlogic");
     }
   });
 
@@ -408,7 +408,7 @@ describe("Integration: the built home page composes all expected regions", () =>
     // engagement (SpendLogic, Hotels4Truckers, PURLPal).
     expect(html).toMatch(/class="case-study-collection"/i);
     expect(html).toContain("SpendLogic");
-    expect(html).toContain("Hotels4Truckers");
+    // hotels4truckers removed at Dan's request expect(html).toContain("Hotels4Truckers");
     expect(html).toContain("PURLPal");
   });
 

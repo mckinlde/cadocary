@@ -72,7 +72,7 @@ const source: ContentSource = {
 };
 
 /** The three seed engagements that MUST appear as case studies (Req 4.1). */
-const SEED_CASE_STUDY_SLUGS = ["spendlogic", "hotels4truckers", "purlpal"] as const;
+const SEED_CASE_STUDY_SLUGS = ["spendlogic", "purlpal"] as const; // hotels4truckers removed at Dan's request
 
 /** Load the real seed content once; fail the suite loudly if it is invalid. */
 function loadBundle(): ContentBundle {
@@ -107,7 +107,7 @@ describe("case-study collection, detail & empty states (task 10.4)", () => {
   /* ---------------------------------------------------------------------------
    * Three seed case studies present (Req 4.1)
    * The Case_Study_Collection presents each existing client engagement
-   * (hotels4truckers, purlpal, spendlogic) as a Case_Study.
+   * (purlpal, spendlogic) as a Case_Study. // hotels4truckers removed at Dan's request
    * ------------------------------------------------------------------------ */
   describe("the three seed engagements are present as case studies (4.1)", () => {
     it("presents exactly the three seed case studies via the date-free ordering (4.1)", () => {
